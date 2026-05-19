@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/gdamore/tcell/v2 v2.8.1
-	github.com/go-git/go-git/v5 v5.19.0
+	github.com/go-git/go-git/v5 v5.19.1
 	github.com/ollama/ollama v0.5.12
 	github.com/rivo/tview v0.0.0-20241227133733-17b7edb88c57
 )
